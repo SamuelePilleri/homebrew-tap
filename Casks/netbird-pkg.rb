@@ -1,9 +1,9 @@
 cask "netbird-pkg" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.84.1"
-  sha256 arm:   "7bd23d7e6f4aea865133d50d31c57a73776050a78df60f7c15b58b40b22d08bb",
-         intel: "18c32e8960d792cc3a20fc4708fadcc217aff2429de883043beea4076bb3a70a"
+  version "0.85.0"
+  sha256 arm:   "698eba15ba87609c065052c70efbd1746383953d047532bc149a8fef64eead8b",
+         intel: "ca65e728fe77de9ac39628854a7b01823fe0e1e2eba92c9985f66acdfad94595"
 
   # pkgs.netbird.io/macos/#{arch} only 302-redirects (with ~1h expiring signed
   # URLs) to this exact GitHub-hosted release asset, so the permalink below is
